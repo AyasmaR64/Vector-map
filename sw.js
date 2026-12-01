@@ -21,7 +21,7 @@ const ASSETS = [
   "./assets/sprites/ofm@2x.json",
   "./assets/sprites/ofm@2x.png",
   "./images/icon-192.png",
-  "./images/icon-512.png",
+  "./images/icon-512.png"
 ];
 
 // Install: Cache assets individually so a single missing/large file does not block SW install
